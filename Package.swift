@@ -6,7 +6,7 @@ import PackageDescription
 let package = Package(
     name: "CountryPicker",
     platforms: [
-        .iOS("11.0")
+        .iOS("15.0")
     ],
     products: [
         // Products define the executables and libraries produced by a package, and make them visible to other packages.
@@ -32,7 +32,7 @@ let package = Package(
         ),
             
         .testTarget(
-            name: "CountryPicker/CountryPicker",
+            name: "CountryPickerTests",
             dependencies: ["CountryPicker"],
             path: "CountryPicker/CountryPickerTests"),
     ]
